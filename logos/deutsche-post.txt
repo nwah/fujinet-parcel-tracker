@@ -1,0 +1,22 @@
+# Deutsche Post: black post horn on yellow
+slugs: deutsche-post
+bg: $2C
+fg: $20
+K: $00
+art:
+................................
+..........KKKKKKKKKK............
+........KKKKKKKKKKKKKK..........
+.......KK............KK........K
+......KK..............KK......KK
+......KK..............KK....KKKK
+K.....KK..............KK..KKKKKK
+KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK
+KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK
+K.....KK..............KK..KKKKKK
+......KK..............KK....KKKK
+......KK..............KK......KK
+.......KK............KK........K
+........KKKKKKKKKKKKKK..........
+..........KKKKKKKKKK............
+................................
